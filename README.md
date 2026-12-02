@@ -11,7 +11,7 @@
 </div>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“Programs must be written for people to read, and only incidentally for machines to execute.”</i> — Harold Abelson</p>
+<p align="center"><i>“Talk is cheap. Show me the code.”</i> — Linus Torvalds</p>
 <!-- QUOTE:END -->
 
 <br />
