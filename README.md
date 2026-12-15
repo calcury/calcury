@@ -11,7 +11,7 @@
 </div>
 
 <!-- QUOTE:START -->
-<p align="center"><i>“You cannot connect the dots looking forward; you can only connect them looking backwards.”</i> — Steve Jobs</p>
+<p align="center"><i>“Controlling complexity is the essence of computer programming.”</i> — Brian Kernighan</p>
 <!-- QUOTE:END -->
 
 <br />
